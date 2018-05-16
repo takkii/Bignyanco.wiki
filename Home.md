@@ -1,9 +1,9 @@
 Welcome to the Bignyanco wiki!
 
-neovim plugins into ruby-dictionary3.
+ruby-dictionary3 into neovim plugins.
 
-dein plugin manager 'takkii/Bignyanco' install.
+using dein plugin manager 'takkii/Bignyanco' install.
 
-ruby version up, Bignyanco deoplete word add.
+deoplete moving word right looks [neko_dictionary].
 
 Special thanks.
