@@ -1,6 +1,8 @@
 # Neovim / Vim対象
 
-_HEADを使わない方法_
+_deopleteでHEADを使わない方法_
+
+※ call dein#update()で破損しないために。
 
 ### .vim または .config/nvim
 
